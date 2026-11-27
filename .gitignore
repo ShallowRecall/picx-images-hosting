@@ -1,0 +1,5 @@
+# 本地私人素材，跨设备版保存在私有仓库 agent-model-assets-private
+agent-model-assets/
+
+# IDE 本地配置
+.idea/
